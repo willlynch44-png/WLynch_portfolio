@@ -1,4 +1,4 @@
-# Project 3: [Project Title]
+# Project 3: [Project 
 
 ## Overview
 [Provide a comprehensive overview of your project here]
